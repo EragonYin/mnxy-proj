@@ -1,0 +1,6 @@
+[submodule "恢复工具"]
+	path = 恢复工具
+	url = https://github.com/EragonYin/mnxy-extract.git
+[submodule "恢复美术资源"]
+	path = 恢复美术资源
+	url = https://github.com/EragonYin/mnxy-resource.git
